@@ -1,0 +1,168 @@
+REPOSITORY: /home/kquant/Documents/code/ghouljamz
+========================================================================
+Token counts: (exact, tiktoken)   |   Max file size: 256 KB
+Context window reference: 150,000 usable tokens
+
+DIRECTORY TREE
+  Columns: loc | ~tokens | language
+
+📁 archive/
+  📄 gitkeep      3 loc  ~   37 tok
+📁 docs/
+  📄 AESTHETIC_SCORING.md    362 loc  ~ 3.3k tok  [Markdown]
+  📄 ASAL_ARCHIVE.md    183 loc  ~ 1.7k tok  [Markdown]
+  📄 AUDIO_PIPELINE.md    353 loc  ~ 3.4k tok  [Markdown]
+  📄 BACKEND_ARCH.md    143 loc  ~ 1.4k tok  [Markdown]
+  📄 BEAT_SYNC.md    181 loc  ~ 1.8k tok  [Markdown]
+  📄 BUILD_ORDER.md    235 loc  ~ 2.7k tok  [Markdown]
+  📄 COMPETITIVE.md     90 loc  ~ 1.1k tok  [Markdown]
+  📄 DV_INTEGRATION.md    113 loc  ~ 1.3k tok  [Markdown]
+  📄 FLOW_LENIA.md    144 loc  ~ 1.5k tok  [Markdown]
+  📄 FRONTEND_ARCH.md    279 loc  ~ 2.7k tok  [Markdown]
+  📄 GHOST_SPECIES.md    389 loc  ~ 4.6k tok  [Markdown]
+  📄 LATENCY_COMPENSATION.md     58 loc  ~  592 tok  [Markdown]
+  📄 ORPHEUS_MODEL.md    277 loc  ~ 3.0k tok  [Markdown]
+  📄 SYSTEM_OVERVIEW.md    217 loc  ~ 2.7k tok  [Markdown]
+  📄 TECHNIQUE_VOCABULARY.md    484 loc  ~ 5.3k tok  [Markdown]
+  📄 TRAINING_PIPELINE.md    680 loc  ~ 6.3k tok  [Markdown]
+  📄 WEBGPU_UPGRADE.md    100 loc  ~  995 tok  [Markdown]
+📁 ghouljamz-app/
+  📁 public/
+  📁 src/
+    📁 components/
+      📄 IntentOverlay.jsx     48 loc  ~  368 tok  [JavaScript/React]
+      📄 PerformanceUI.jsx    366 loc  ~ 3.4k tok  [JavaScript/React]
+    📁 hooks/
+      📄 useAudioAnalyser.js     98 loc  ~  906 tok  [JavaScript]
+      📄 useBeatSync.js     93 loc  ~ 1.0k tok  [JavaScript]
+      📄 useChoreography.js    107 loc  ~ 1.3k tok  [JavaScript]
+      📄 useLatencyCalibration.js     55 loc  ~  452 tok  [JavaScript]
+      📄 useWebSocket.js     53 loc  ~  415 tok  [JavaScript]
+    📁 shaders/
+    📁 simulations/
+      📄 Lenia.jsx    556 loc  ~ 7.2k tok  [JavaScript/React]
+    📁 utils/
+      📄 interpolation.js     70 loc  ~  677 tok  [JavaScript]
+      📄 parameterSpace.js     51 loc  ~  537 tok  [JavaScript]
+    📁 webgpu/
+    📄 App.jsx     23 loc  ~  177 tok  [JavaScript/React]
+    📄 main.jsx      9 loc  ~   50 tok  [JavaScript/React]
+  📄 index.html     21 loc  ~  214 tok  [HTML]
+  📄 package.json     20 loc  ~  172 tok  [JSON]
+  📄 vite.config.js     23 loc  ~  193 tok  [JavaScript]
+📁 ghouljamz-server/
+  📁 archive/
+  📁 flow_lenia/
+  📁 routes/
+    📄 __init__.py      5 loc  ~   43 tok  [Python]
+    📄 analyze.py     34 loc  ~  279 tok  [Python]
+  📁 utils/
+    📄 lenia_numpy.py    140 loc  ~ 1.6k tok  [Python]
+  📄 audio_pipeline.py    219 loc  ~ 2.2k tok  [Python]
+  📄 choreography.py     40 loc  ~  644 tok  [Python]
+  📄 config.py    101 loc  ~ 1.4k tok  [Python]
+  📄 evaluator.py     79 loc  ~  934 tok  [Python]
+  📄 ghouljamz_server.py     84 loc  ~  633 tok  [Python]
+  📄 homeostasis.py     73 loc  ~  722 tok  [Python]
+  📄 mert_worker.py     40 loc  ~  397 tok  [Python]
+  📄 orpheus_client.py    134 loc  ~ 1.6k tok  [Python]
+  📄 requirements-mert.txt      9 loc  ~  117 tok
+  📄 requirements.txt     47 loc  ~  531 tok
+📁 scripts/
+  📄 hey-dumbass.txt     29 loc  ~  191 tok
+  📄 repo_map.py    425 loc  ~ 3.8k tok  [Python]
+  📄 setup.sh     64 loc  ~  658 tok  [Shell]
+  📄 start.sh     47 loc  ~  424 tok  [Shell]
+📁 tests/
+  📁 backend/
+  📁 frontend/
+  📁 json/
+    📄 test_choreography.json    360 loc  ~ 3.2k tok  [JSON]
+📁 training/
+  📁 data/
+  📁 kto/
+    📁 data/
+    📄 train_kto.py     77 loc  ~  642 tok  [Python]
+  📁 rewards/
+  📁 scripts/
+  📄 generate_dataset.py     89 loc  ~  773 tok  [Python]
+  📄 train_reinforce.py    135 loc  ~ 1.5k tok  [Python]
+  📄 train_sft.py     83 loc  ~  750 tok  [Python]
+📄 .env.example     22 loc  ~  169 tok
+📄 gitignore     79 loc  ~  291 tok
+📄 README.md     76 loc  ~  803 tok  [Markdown]
+
+========================================================================
+LOC + TOKENS BY LANGUAGE
+
+  Markdown            4364 loc  ~   45k tok   30% ctx   18 files  ████████████████
+  Python              1758 loc  ~   17k tok   12% ctx   16 files  ██████
+  JavaScript/React    1002 loc  ~   11k tok    7% ctx    5 files  ███
+  JavaScript           550 loc  ~  5.5k tok    4% ctx    8 files  █
+  JSON                 380 loc  ~  3.3k tok    2% ctx    2 files  █
+  Shell                111 loc  ~  1.1k tok    1% ctx    2 files  
+  HTML                  21 loc  ~   214 tok    0% ctx    1 files  
+
+  TOTAL               8186 loc  ~   84k tok   56% of usable context
+
+  ✓  Fits in one context window if needed.
+
+========================================================================
+FILES BY TOKEN COST  (heaviest context cost first)
+
+   tokens    loc  % ctx  language                path
+  -------  -----  -----  ----------------------  ----------------------------------------
+  ~  7.2k    556     5%  JavaScript/React        ghouljamz-app/src/simulations/Lenia.jsx
+  ~  6.3k    680     4%  Markdown                docs/TRAINING_PIPELINE.md
+  ~  5.3k    484     4%  Markdown                docs/TECHNIQUE_VOCABULARY.md
+  ~  4.6k    389     3%  Markdown                docs/GHOST_SPECIES.md
+  ~  3.8k    425     3%  Python                  scripts/repo_map.py
+  ~  3.4k    366     2%  JavaScript/React        ghouljamz-app/src/components/PerformanceUI.jsx
+  ~  3.4k    353     2%  Markdown                docs/AUDIO_PIPELINE.md
+  ~  3.3k    362     2%  Markdown                docs/AESTHETIC_SCORING.md
+  ~  3.2k    360     2%  JSON                    tests/json/test_choreography.json
+  ~  3.0k    277     2%  Markdown                docs/ORPHEUS_MODEL.md
+  ~  2.7k    279     2%  Markdown                docs/FRONTEND_ARCH.md
+  ~  2.7k    235     2%  Markdown                docs/BUILD_ORDER.md
+  ~  2.7k    217     2%  Markdown                docs/SYSTEM_OVERVIEW.md
+  ~  2.2k    219     1%  Python                  ghouljamz-server/audio_pipeline.py
+  ~  1.8k    181     1%  Markdown                docs/BEAT_SYNC.md
+  ~  1.7k    183     1%  Markdown                docs/ASAL_ARCHIVE.md
+  ~  1.6k    134     1%  Python                  ghouljamz-server/orpheus_client.py
+  ~  1.6k    140     1%  Python                  ghouljamz-server/utils/lenia_numpy.py
+  ~  1.5k    135     1%  Python                  training/train_reinforce.py
+  ~  1.5k    144     1%  Markdown                docs/FLOW_LENIA.md
+  ~  1.4k    143     1%  Markdown                docs/BACKEND_ARCH.md
+  ~  1.4k    101     1%  Python                  ghouljamz-server/config.py
+  ~  1.3k    113     1%  Markdown                docs/DV_INTEGRATION.md
+  ~  1.3k    107     1%  JavaScript              ghouljamz-app/src/hooks/useChoreography.js
+  ~  1.1k     90     1%  Markdown                docs/COMPETITIVE.md
+  ~  1.0k     93     1%  JavaScript              ghouljamz-app/src/hooks/useBeatSync.js
+  ~   995    100     1%  Markdown                docs/WEBGPU_UPGRADE.md
+  ~   934     79     1%  Python                  ghouljamz-server/evaluator.py
+  ~   906     98     1%  JavaScript              ghouljamz-app/src/hooks/useAudioAnalyser.js
+  ~   803     76     1%  Markdown                README.md
+  ~   773     89     1%  Python                  training/generate_dataset.py
+  ~   750     83     0%  Python                  training/train_sft.py
+  ~   722     73     0%  Python                  ghouljamz-server/homeostasis.py
+  ~   677     70     0%  JavaScript              ghouljamz-app/src/utils/interpolation.js
+  ~   658     64     0%  Shell                   scripts/setup.sh
+  ~   644     40     0%  Python                  ghouljamz-server/choreography.py
+  ~   642     77     0%  Python                  training/kto/train_kto.py
+  ~   633     84     0%  Python                  ghouljamz-server/ghouljamz_server.py
+  ~   592     58     0%  Markdown                docs/LATENCY_COMPENSATION.md
+  ~   537     51     0%  JavaScript              ghouljamz-app/src/utils/parameterSpace.js
+  ~   452     55     0%  JavaScript              ghouljamz-app/src/hooks/useLatencyCalibration.js
+  ~   424     47     0%  Shell                   scripts/start.sh
+  ~   415     53     0%  JavaScript              ghouljamz-app/src/hooks/useWebSocket.js
+  ~   397     40     0%  Python                  ghouljamz-server/mert_worker.py
+  ~   368     48     0%  JavaScript/React        ghouljamz-app/src/components/IntentOverlay.jsx
+  ~   279     34     0%  Python                  ghouljamz-server/routes/analyze.py
+  ~   214     21     0%  HTML                    ghouljamz-app/index.html
+  ~   193     23     0%  JavaScript              ghouljamz-app/vite.config.js
+  ~   177     23     0%  JavaScript/React        ghouljamz-app/src/App.jsx
+  ~   172     20     0%  JSON                    ghouljamz-app/package.json
+  ~    50      9     0%  JavaScript/React        ghouljamz-app/src/main.jsx
+  ~    43      5     0%  Python                  ghouljamz-server/routes/__init__.py
+
+  Cumulative if all pasted: ~84k (56% of usable context)

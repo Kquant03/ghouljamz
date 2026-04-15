@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.egg
+
+# Models & weights (large binaries — use HF CLI to download)
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Archive (pre-computed, regenerate with generate_archive.sh)
+archive/*.npz
+archive/*.npy
+
+# Training outputs
+training/runs/
+training/checkpoints/
+training/outputs/
+training/wandb/
+training/data/*.jsonl
+training/data/*.parquet
+
+# Node
+node_modules/
+.pnp
+.pnp.js
+
+# Vite build output
+ghouljamz-app/dist/
+ghouljamz-app/.vite/
+
+# Environment — NEVER commit real secrets
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Audio uploads (user content, not source)
+ghouljamz-server/uploads/
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

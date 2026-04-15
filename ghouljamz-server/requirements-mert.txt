@@ -1,0 +1,9 @@
+# Isolated venv for MERT-v1-330M.
+# MERT's custom modeling code breaks silently above transformers 4.38.
+# This venv is called via subprocess from audio_pipeline.py.
+# Setup: python3 -m venv .venv-mert && .venv-mert/bin/pip install -r requirements-mert.txt
+transformers==4.38
+torch==2.5.1
+torchaudio==2.5.1
+librosa==0.10.2
+numpy==1.26.4

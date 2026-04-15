@@ -1,0 +1,47 @@
+# ── Core server ──────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+msgpack==1.1.0
+websockets==13.1
+
+# ── Audio analysis ───────────────────────────────────
+librosa==0.10.2
+soundfile==0.13.1
+numpy==2.2.2
+scipy==1.15.1
+pyannote.audio==4.0.4
+torchmetrics==1.7.1
+whisperx==3.8.5
+demucs==4.0.1
+
+# ── Music structure & beats ──────────────────────────
+# allin1:    pip install "allin1==1.1.0"                                        (setup.sh)
+# madmom:    pip install git+https://github.com/CPJKU/madmom.git               (setup.sh)
+# beat_this: pip install https://github.com/CPJKU/beat_this/archive/main.zip   (setup.sh)
+
+# ── ML / inference ───────────────────────────────────
+# transformers>=4.48 required by whisperx 3.8.5
+# MERT requires transformers==4.38 — runs in separate .venv-mert (see setup.sh)
+transformers>=4.48.0
+torch==2.8.0
+torchaudio==2.8.0
+
+# ── Optimization ─────────────────────────────────────
+cmaes==0.10.0
+ribs==0.8.0
+
+# ── Aesthetic scoring ────────────────────────────────
+open-clip-torch==2.26.1
+Pillow==10.4.0
+
+# ── Inference ────────────────────────────────────────
+# sglang[all]: pip install "sglang[all]"   (setup.sh)
+openai==1.50.0
+
+# ── Utilities ────────────────────────────────────────
+# pyfftw==0.14.0  — requires system libfftw3-dev; install with:
+#   sudo apt install libfftw3-dev && uv pip install pyfftw==0.14.0
+# scipy.fft is used as fallback and is sufficient for current phases.
+python-dotenv==1.0.1
+tqdm==4.67.1

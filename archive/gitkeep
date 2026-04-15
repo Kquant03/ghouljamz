@@ -1,0 +1,3 @@
+# This directory holds pre-computed MAP-Elites species archives (.npz).
+# Generate with: bash scripts/generate_archive.sh
+# Or download from: [release assets]

@@ -1,0 +1,4 @@
+# This directory holds downloaded model weights.
+# Populate with:
+#   huggingface-cli download google/gemma-4-e4b-it --local-dir ./models/gemma-4-e4b-it
+# Fine-tuned Orpheus checkpoints live here after training/train_sft.py completes.
